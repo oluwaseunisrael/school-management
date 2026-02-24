@@ -1,0 +1,10 @@
+RewriteEngine On
+
+# Don't rewrite existing files
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Add .php extension for admin files
+RewriteCond %{DOCUMENT_ROOT}/admin/$1.php -f
+RewriteRule ^(.+?)/?$ $1.php [L]

@@ -1,0 +1,167 @@
+.events-hero {
+            background: linear-gradient(rgba(30, 58, 138, 0.8), rgba(30, 58, 138, 0.8)), url('../img/15.jpg');
+            background-size: cover;
+            background-position: center;
+            padding: 100px 0;
+            color: white;
+            text-align: center;
+        }
+        
+        .events-content {
+            padding: 80px 0;
+        }
+            .section-titles {
+            font-size: 2rem!important;
+            color: #555;
+            margin-bottom: 20px;
+            font-weight: 500;
+            text-align: center!important;
+        }
+        
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: var(--primary-600);
+            margin-bottom: 50px;
+            text-align: center;
+        }
+         .about-content {
+            padding: 80px 2%;
+        }
+        .about-text {
+            font-size: 1rem;
+            line-height: 1.8;
+            color: #4b5563;
+            margin-bottom: 30px;
+        }
+        
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+        
+        .value-card {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+           
+            transition: transform 0.3s ease;
+            text-align: center;
+        }
+        
+        .value-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .value-icon {
+            width: 70px;
+            height: 70px;
+            background: var(--primary-100);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            color: var(--primary-700);
+            font-size: 1.8rem;
+        }
+        
+        .value-title {
+            font-size: 1.rem;
+            color: #1e3a8a;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        
+        .facilities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+        
+        .facility-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+           
+            transition: transform 0.3s ease;
+        }
+        
+        .facility-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .facility-image {
+            height: 200px;
+            overflow: hidden;
+        }
+        
+        .facility-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .facility-card:hover .facility-image img {
+            transform: scale(1.1);
+        }
+        
+        .facility-content {
+            padding: 20px;
+        }
+        
+        .facility-title {
+            font-size: 1.2rem;
+            color: #1e3a8a;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        
+        .mission-vision {
+            background: var(--primary-50);
+            padding: 80px 0;
+            margin: 80px 0;
+        }
+        
+        .mission-vision-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 50px;
+        }
+        
+        .mission-card, .vision-card {
+            background: white;
+            border-radius: 12px;
+            padding: 40px;
+            
+        }
+        
+        .mission-card h3, .vision-card h3 {
+            font-size: 1.2rem;
+            color: #1e3a8a;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        
+        .mission-card p, .vision-card p {
+            font-size: 1rem;
+            line-height: 1.8;
+            color: #4b5563;
+        }
+        
+        @media (max-width: 768px) {
+            .section-titles {
+                font-size: 1.5rem!important;
+            }
+            
+            .mission-vision-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .mission-card, .vision-card {
+                padding: 30px 20px;
+            }
+        }

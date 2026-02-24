@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adinoheightschool Portal Selection</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+        
+        body {
+            background: white;
+       
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .portal-container {
+            width: 100%;
+            max-width: 500px;
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+           
+            border: 1px solid #e5e7eb;
+        }
+        
+        .logo-section {
+            padding: 40px;
+            text-align: center;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        
+        .logo {
+            width: 100px;
+            height: 100px;
+      
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+        }
+        
+        .logo img {
+            width: 80px;
+            height: 80px;
+        }
+        
+        .school-name h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 5px;
+            color: #1e3a8a;
+        }
+        
+        .school-name p {
+            font-size: 14px;
+            color: #666;
+        }
+        
+        .portal-section {
+            padding: 40px;
+            text-align: center;
+        }
+        
+        .portal-header {
+            margin-bottom: 40px;
+        }
+        
+        .portal-header h2 {
+            font-size: 24px;
+            color: #1e3a8a;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        
+        .portal-header p {
+            color: #666;
+            font-size: 16px;
+        }
+        
+        .portal-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .portal-button {
+            display: flex;
+            align-items: center;
+            padding: 25px;
+            background: white;
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .portal-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(30, 58, 138, 0.15);
+            border-color: #1e40af;
+        }
+        
+        .portal-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 20px;
+            font-size: 24px;
+            color: white;
+            flex-shrink: 0;
+        }
+        
+        .primary-icon {
+            background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+        }
+        
+        .secondary-icon {
+            background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+        }
+        
+        .portal-info {
+            text-align: left;
+        }
+        
+        .portal-info h3 {
+            font-size: 18px;
+            color: #1e3a8a;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+        
+        .portal-info p {
+            color: #666;
+            font-size: 14px;
+        }
+        
+        .back-link {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #e5e7eb;
+        }
+        
+        .back-link a {
+            color: #64748b;
+            text-decoration: none;
+            font-size: 14px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: color 0.3s ease;
+        }
+        
+        .back-link a:hover {
+            color: #1e40af;
+        }
+        
+        @media (max-width: 576px) {
+            body {
+                padding: 10px;
+            }
+            
+            .portal-container {
+                max-width: 100%;
+            }
+            
+            .logo-section {
+                padding: 30px 20px;
+            }
+            
+            .portal-section {
+                padding: 30px 20px;
+            }
+            
+            .portal-button {
+                padding: 20px;
+            }
+            
+            .portal-icon {
+                width: 50px;
+                height: 50px;
+                font-size: 20px;
+                margin-right: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="portal-container">
+        <!-- Logo Section -->
+        <div class="logo-section">
+            <div class="logo">
+                <img src="img/logotwo.png" alt="Adinoheight Logo">
+            </div>
+           
+        </div>
+        
+        <!-- Portal Selection Section -->
+        <div class="portal-section">
+            <div class="portal-header">
+                <h2>Choose Your Portal</h2>
+                <p>Select your school to access the appropriate portal</p>
+            </div>
+            
+            <!-- Portal Buttons -->
+            <div class="portal-buttons">
+                <!-- Primary School Button -->
+                <a href="https://adinoheightschools.com/portal_login" target="_blank" class="portal-button">
+                    <div class="portal-icon primary-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="portal-info">
+                        <h3>Primary School Portal</h3>
+                        <p>Access academic information, results, and communications for primary students</p>
+                    </div>
+                </a>
+                
+                <!-- Secondary School Button -->
+                <a href="https://adinoheightcollege.com/" target="_blank" class="portal-button">
+                    <div class="portal-icon secondary-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <div class="portal-info">
+                        <h3>Secondary School Portal</h3>
+                        <p>Access academic information, results, and communications for secondary students</p>
+                    </div>
+                </a>
+            </div>
+            
+           
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,9 @@
+vendor/ 
+PHPMailer-master/ 
+student/tcpdf/ 
+*.log 
+error_log 
+admin/qr_codes/ 
+*.zip 
+*.lnk 
+uploads/ 

@@ -1,0 +1,21 @@
+{
+  "name": "Adinoheight College",
+  "short_name": "Adinoheight",
+  "start_url": "/index.php",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1d4ed8",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/img/logotwo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/img/logotwo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
